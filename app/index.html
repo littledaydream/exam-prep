@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hi治療師</title>
+<meta name="description" content="職能、物理、語言、呼吸治療師國考歷屆試題與逐題詳解">
+<meta name="theme-color" content="#fbf6ef">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <button class="icon-btn" id="back" aria-label="返回" hidden>‹</button>
+  <h1 id="title">Hi治療師</h1>
+  <a class="top-search" id="top-search" href="#/search" aria-label="搜尋題目">搜尋</a>
+  <span id="net" class="net" hidden>離線</span>
+</header>
+<main id="view" aria-live="polite"></main>
+<nav class="tabs" id="tabs">
+  <a href="#/" data-tab="home">題庫</a>
+  <a href="#/practice" data-tab="practice">隨手練</a>
+  <a href="#/cbt" data-tab="cbt">模擬考</a>
+  <a href="#/wrong" data-tab="wrong">錯題本</a>
+  <a href="#/stats" data-tab="stats">分析</a>
+</nav>
+<script src="fun.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

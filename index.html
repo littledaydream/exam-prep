@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f5f7f4">
+  <meta name="description" content="台灣國家考試（職能治療師、物理治療師）與國中教育會考（108–115 年）歷屆試題練習平台。">
+  <title>歷屆試題準備中心｜Hi治療師 × 這題會考</title>
+  <link rel="icon" href="cap/icon.svg" type="image/svg+xml">
+  <style>
+    :root {
+      --bg: #f5f7f4;
+      --card: #ffffff;
+      --ink: #162420;
+      --muted: #586963;
+      --line: #dde3de;
+      --kk-primary: #c86a3c;
+      --kk-soft: #faede3;
+      --cap-primary: #12443a;
+      --cap-soft: #eaf3ec;
+      --radius: 22px;
+      --sans: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background: var(--bg);
+      color: var(--ink);
+      font: 16px/1.6 var(--sans);
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      width: min(100% - 40px, 1040px);
+      margin-inline: auto;
+    }
+    header {
+      padding: 28px 0 12px;
+    }
+    .eyebrow {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #e5ece7;
+      color: #214e41;
+      font: 700 12px/1.4 var(--mono);
+      letter-spacing: .08em;
+    }
+    h1 {
+      margin: 12px 0 8px;
+      font-size: clamp(28px, 4.5vw, 44px);
+      line-height: 1.16;
+      letter-spacing: -.03em;
+    }
+    .lead {
+      margin: 0;
+      max-width: 58ch;
+      color: var(--muted);
+      font-size: clamp(15px, 1.6vw, 17px);
+    }
+    main {
+      flex: 1;
+      padding: 24px 0 48px;
+    }
+    .portal-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+    .portal-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 26px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--card);
+      color: inherit;
+      text-decoration: none;
+      transition: transform .16s ease, box-shadow .16s ease, border-color .16s ease;
+    }
+    .portal-card:hover, .portal-card:focus-visible {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 34px rgba(18, 42, 34, .08);
+    }
+    .portal-card.cap:hover, .portal-card.cap:focus-visible { border-color: #7ea798; }
+    .portal-card.kk:hover, .portal-card.kk:focus-visible { border-color: #df9e7b; }
+    .card-top {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .app-badge {
+      width: 54px;
+      height: 54px;
+      flex: 0 0 54px;
+      border-radius: 15px;
+      display: grid;
+      place-items: center;
+    }
+    .app-badge svg { width: 32px; height: 32px; }
+    .cap .app-badge { background: var(--cap-primary); color: #dcedaf; }
+    .kk .app-badge { background: linear-gradient(135deg, #c86a3c, #e3964a); color: #fffdf9; }
+    .card-title h2 { margin: 0; font-size: 23px; line-height: 1.25; }
+    .card-title span { color: var(--muted); font-size: 13px; font-weight: 600; }
+    .desc { margin: 14px 0 0; color: #34443e; font-size: 15px; }
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 14px;
+    }
+    .tags span {
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 650;
+    }
+    .cap .tags span { background: var(--cap-soft); color: var(--cap-primary); }
+    .kk .tags span { background: var(--kk-soft); color: var(--kk-primary); }
+    .card-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+    }
+    .progress-note {
+      color: var(--muted);
+      font: 600 13px/1.4 var(--mono);
+    }
+    .cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 10px 16px;
+      border-radius: 11px;
+      font-size: 14px;
+      font-weight: 750;
+      color: #fff;
+      white-space: nowrap;
+    }
+    .cap .cta { background: var(--cap-primary); }
+    .kk .cta { background: var(--kk-primary); }
+    footer {
+      padding: 18px 0 28px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+    }
+    @media (max-width: 740px) {
+      .wrap { width: calc(100% - 28px); }
+      .portal-grid { grid-template-columns: 1fr; }
+      .portal-card { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <span class="eyebrow">OFFLINE-READY EXAM HUB</span>
+    <h1>歷屆試題準備中心</h1>
+    <p class="lead">選擇要練習的考試題庫。兩套系統皆支援離線作答、章節／知識點分類、錯題複習與弱點分析，進度自動儲存在本機瀏覽器。</p>
+  </header>
+
+  <main class="wrap">
+    <div class="portal-grid">
+      <a class="portal-card cap" href="./cap/">
+        <div>
+          <div class="card-top">
+            <div class="app-badge" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none">
+                <path d="M9 13c6-2.5 10.5-1.2 15 2.5 4.5-3.7 9-5 15-2.5v23c-6-2.5-10.5-1.2-15 2.5-4.5-3.7-9-5-15-2.5zm15 2.5v23" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M15 19h4m-4 6h4m10-6h4m-4 6h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="card-title">
+              <h2>這題會考</h2>
+              <span>國中教育會考 · 108–115 年（八屆完整收錄）</span>
+            </div>
+          </div>
+          <p class="desc">八屆共 1,913 道選擇題，支援國一／國二／國三跨版本分年級刷題、單題即看詳解考點、上機模擬考與記憶曲線錯題排程。</p>
+          <div class="tags">
+            <span>國文 · 英文 · 數學 · 社會 · 自然</span>
+            <span>國一～國三分年級</span>
+            <span>單題即點即看詳解</span>
+            <span>上機模擬考</span>
+          </div>
+        </div>
+        <div class="card-foot">
+          <span class="progress-note" id="cap-progress">本機進度載入中…</span>
+          <span class="cta">進入會考題庫 →</span>
+        </div>
+      </a>
+
+      <a class="portal-card kk" href="./app/">
+        <div>
+          <div class="card-top">
+            <div class="app-badge" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none">
+                <rect x="10" y="7" width="28" height="34" rx="5" stroke="currentColor" stroke-width="2.8"/>
+                <circle cx="18" cy="17" r="2.3" fill="currentColor"/>
+                <circle cx="25" cy="17" r="2.3" stroke="currentColor" stroke-width="1.8"/>
+                <circle cx="18" cy="25" r="2.3" stroke="currentColor" stroke-width="1.8"/>
+                <circle cx="25" cy="25" r="2.3" fill="currentColor"/>
+                <path d="M16 33h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="card-title">
+              <h2>Hi治療師</h2>
+              <span>職能 · 物理 · 語言 · 呼吸治療師 國考歷屆試題</span>
+            </div>
+          </div>
+          <p class="desc">考選部 13,020 道歷屆試題、溫和護眼暖色介面，支援隨手刷題立即看詳解、章節分類、錯題記憶曲線與 60 分鐘上機模擬考。</p>
+          <div class="tags">
+            <span>職能 · 物理 · 語言 · 呼吸</span>
+            <span>隨手練即看詳解</span>
+            <span>上機模擬考</span>
+            <span>記憶曲線複習</span>
+          </div>
+        </div>
+        <div class="card-foot">
+          <span class="progress-note" id="kk-progress">本機進度載入中…</span>
+          <span class="cta">進入國考題庫 →</span>
+        </div>
+      </a>
+    </div>
+  </main>
+
+  <footer class="wrap">
+    試題來源：國立臺灣師範大學心理與教育測驗研究發展中心（國中教育會考）、考選部考畢試題查詢平台（專技高考）。依法舉行之考試試題依《著作權法》第 9 條不受著作權保護。
+  </footer>
+
+  <script>
+    (() => {
+      try {
+        const cap = JSON.parse(localStorage.getItem('cap1') || '{}');
+        const done = Object.keys(cap.a || {}).length;
+        const due = Object.values(cap.r || {}).filter(r => r && r.due <= Date.now()).length;
+        document.getElementById('cap-progress').textContent =
+          done ? `已作答 ${done} 題${due ? ` · 今日待複習 ${due} 題` : ''}` : '尚未開始作答';
+      } catch {
+        document.getElementById('cap-progress').textContent = '支援離線保存進度';
+      }
+      try {
+        const kk = JSON.parse(localStorage.getItem('kk1') || '{}');
+        const done = Object.keys(kk.a || {}).length;
+        const due = Object.values(kk.r || {}).filter(r => r && r.due <= Date.now()).length;
+        document.getElementById('kk-progress').textContent =
+          done ? `已作答 ${done} 題${due ? ` · 今日待複習 ${due} 題` : ''}` : '尚未開始作答';
+      } catch {
+        document.getElementById('kk-progress').textContent = '支援離線保存進度';
+      }
+    })();
+  </script>
+</body>
+</html>
